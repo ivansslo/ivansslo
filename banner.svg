@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Ivan Ssl/Slo banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070f"/>
+      <stop offset="55%" stop-color="#0a1128"/>
+      <stop offset="100%" stop-color="#05070f"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="goldline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- grid halus -->
+  <g stroke="#1e293b" stroke-width="0.6" opacity="0.35">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200 M0 320 H1200"/>
+    <path d="M100 0 V400 M300 0 V400 M500 0 V400 M700 0 V400 M900 0 V400 M1100 0 V400"/>
+  </g>
+
+  <!-- jaringan saraf otak -->
+  <g filter="url(#glow)">
+    <g stroke="url(#brain)" stroke-width="1.4" fill="none" opacity="0.9">
+      <path d="M870 200 L920 140 L980 110 L1040 130"/>
+      <path d="M870 200 L930 220 L990 260 L1050 270"/>
+      <path d="M920 140 L990 160 L1040 130"/>
+      <path d="M980 110 L990 160 L1050 200"/>
+      <path d="M990 160 L990 260"/>
+      <path d="M990 160 L1050 200 L1100 170"/>
+      <path d="M930 220 L990 260 L1050 270 L1110 230"/>
+      <path d="M1050 200 L1050 270"/>
+      <path d="M1050 200 L1110 170 L1160 200"/>
+      <path d="M1050 270 L1110 230 L1160 200"/>
+    </g>
+    <g fill="#22d3ee">
+      <circle cx="870" cy="200" r="5"/>
+      <circle cx="920" cy="140" r="4"/>
+      <circle cx="980" cy="110" r="5"/>
+      <circle cx="1040" cy="130" r="4"/>
+      <circle cx="930" cy="220" r="4"/>
+      <circle cx="990" cy="160" r="6"/>
+      <circle cx="990" cy="260" r="4"/>
+      <circle cx="1050" cy="200" r="6"/>
+      <circle cx="1050" cy="270" r="4"/>
+      <circle cx="1110" cy="170" r="4"/>
+      <circle cx="1110" cy="230" r="5"/>
+      <circle cx="1160" cy="200" r="6"/>
+    </g>
+    <circle cx="990" cy="160" r="6" fill="#fbbf24"/>
+    <circle cx="1050" cy="200" r="6" fill="#fbbf24"/>
+    <circle cx="1160" cy="200" r="6" fill="#fbbf24"/>
+  </g>
+
+  <!-- garis emas pemisah -->
+  <rect x="80" y="298" width="520" height="2" fill="url(#goldline)"/>
+
+  <!-- teks utama -->
+  <text x="80" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#e2e8f0">IVAN SSL / SLO</text>
+  <text x="80" y="200" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#7dd3fc">Architect of minds, not just models.</text>
+  <text x="80" y="245" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#fbbf24">"The best AI you've never heard of."</text>
+  <text x="80" y="340" font-family="'Courier New', monospace" font-size="14" fill="#64748b">on-device agents · autonomous fleets · self-healing infrastructure · security research</text>
+</svg>
