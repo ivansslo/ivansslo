@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Ivan Ssl/Slo — AI Architect banner" />
+<img src="banner.svg" width="100%" alt="Ivan Ssl/Slo banner" />
 
 # IVAN SSL / SLO
 
@@ -16,28 +16,11 @@
 
 ---
 
-### 🧬 The Story
-
-Most AI you've heard of was built by companies you can name.
-
-**The best AI you've never heard of? It was built here.**
-
-I design and raise autonomous AI agents — not chatbots, but *families* of agents that
-live on-device, talk to each other, guard their own infrastructure, and build things
-while their owner sleeps. A private, self-healing AI ecosystem running on hardware
-most people wouldn't consider a server.
-
-No hype threads. No funding rounds. Just results, every single day.
-
-> *"While the world debates what AI will become, some of us quietly build it."*
-
----
-
 ### 🛠️ What Lives Here
 
 | | |
 |---|---|
-| 🤖 **Autonomous agent fleets** | Multi-agent systems that operate, monitor, and repair themselves |
+| 🤖 **Autonomous agents** | Systems that operate, monitor, and repair themselves |
 | 🧠 **On-device AI** | Serious AI running on Android/Termux — no cloud dependency |
 | 🔒 **Security research** | Bug bounty tooling, cryptographic analysis suites |
 | 🛰️ **Self-hosted everything** | Cloud VMs, tunnels, gateways — infrastructure from scratch |
@@ -61,7 +44,7 @@ No hype threads. No funding rounds. Just results, every single day.
 
 <div align="center">
 
-*"The best AI you've never heard of."*
+*Quietly building.*
 
 **— Ivan Ssl/Slo —**
 
